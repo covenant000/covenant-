@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> Eksubro Verified House Agents | Find Your Dream Home</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html"> Eksubro Verified House Agents</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="agents.html">Agents</a></li>
+          <li class="nav-item"><a class="nav-link" href="houses.html">Houses</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="text-center bg-light p-5 mb-4">
+    <div class="container">
+      <h1 class="display-5 fw-bold text-primary">Find Your Perfect Home Adventure</h1>
+      <p class="lead">Explore verified listings, trusted agents, and homes that make life exciting.</p>
+      <a href="houses.html" class="btn btn-primary btn-lg m-2">Explore Houses</a>
+      <a href="agents.html" class="btn btn-outline-dark btn-lg m-2">Meet Agents</a>
+    </div>
+  </header>
+
+  <!-- About Section -->
+  <div class="container mb-5">
+    <div class="row align-items-center">
+      <div class="col-lg-6">
+        <h2 class="fw-bold">About Eksubro Verified House Agents</h2>
+        <p>We connect you with trusted, verified agents so you can confidently find your dream home. 
+        Our platform helps you discover quality listings, rate agents, and stay safe from scams while house hunting.</p>
+        <a href="agents.html" class="btn btn-success">Get Started</a>
+      </div>
+      <div class="col-lg-6 text-center">
+        <img src="https://images.unsplash.com/photo-1599423300746-b62533397364?auto=format&fit=crop&w=800&q=60" 
+             alt="Beautiful Home" class="img-fluid rounded mt-3" />
+      </div>
+    </div>
+  </div>
+<!-- Featured Houses Section with Swipe -->
+<section class="bg-light py-5">
+  <div class="container text-center">
+    <h2 class="fw-bold mb-4">Featured Houses</h2>
+
+    <!-- Bootstrap Carousel -->
+    <div id="houseCarousel" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-inner">
+
+        <div class="carousel-item active">
+          <div class="card mx-auto" style="max-width: 22rem;">
+            <img src="https://images.unsplash.com/photo-1507089947368-19c1da9775ae?auto=format&fit=crop&w=800&q=60"
+                 class="card-img-top" alt="House 1">
+            <div class="card-body">
+              <h5 class="card-title">Luxury Apartment in Ekiti</h5>
+              <p class="card-text">3 Bedrooms • 2 Bathrooms • NGN 45k</p>
+              <a href="houses.html" class="btn btn-outline-primary">View Details</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <div class="card mx-auto" style="max-width: 22rem;">
+            <img src="https://images.unsplash.com/photo-1595526114035-0d45ed16e3be?auto=format&fit=crop&w=800&q=60"
+                 class="card-img-top" alt="House 2">
+            <div class="card-body">
+              <h5 class="card-title">Cozy Family Home</h5>
+              <p class="card-text">4 Bedrooms • 3 Bathrooms • NGN 38k</p>
+              <a href="houses.html" class="btn btn-outline-primary">View Details</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <div class="card mx-auto" style="max-width: 22rem;">
+            <img src="https://images.unsplash.com/photo-1599423300746-b62533397364?auto=format&fit=crop&w=800&q=60"
+                 class="card-img-top" alt="House 3">
+            <div class="card-body">
+              <h5 class="card-title">Modern Duplex in Abuja</h5>
+              <p class="card-text">5 Bedrooms • 4 Bathrooms • NGN 75M</p>
+              <a href="houses.html" class="btn btn-outline-primary">View Details</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Carousel controls -->
+      <button class="carousel-control-prev" type="button" data-bs-target="#houseCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#houseCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<div class="carousel-indicators">
+  <button type="button" data-bs-target="#houseCarousel" data-bs-slide-to="0" class="active"></button>
+  <button type="button" data-bs-target="#houseCarousel" data-bs-slide-to="1"></button>
+  <button type="button" data-bs-target="#houseCarousel" data-bs-slide-to="2"></button>
+</div>
+
+
+  <!-- Testimonials Section -->
+  <section class="container text-center my-5">
+    <h2 class="fw-bold mb-4">Happy Clients</h2>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="border rounded p-3 h-100">
+          <p>"I found my dream apartment within days! The agents were so professional and transparent."</p>
+          <h6 class="fw-bold text-primary">— Nneka, Ekiti</h6>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="border rounded p-3 h-100">
+          <p>"The rating system made it easy to find reliable agents. No stress, no scams!"</p>
+          <h6 class="fw-bold text-primary">— Emeka, Ekiti</h6>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="border rounded p-3 h-100">
+          <p>"House hunting became an adventure, not a headache. I recommend this to everyone!"</p>
+          <h6 class="fw-bold text-primary">— Sarah, Port Harcourt</h6>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-light text-center py-3 mt-4">
+    <div>© 2025 Eksubro Verified House Agents | Built for Trusted Home Adventures</div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
